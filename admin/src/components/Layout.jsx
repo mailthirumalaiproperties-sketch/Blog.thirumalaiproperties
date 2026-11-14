@@ -5,6 +5,7 @@ import { Link, useRouter } from "../lib/router.jsx";
 
 const NAV = [
   { to: "/", label: "Dashboard", icon: "M3 12l9-9 9 9M5 10v10h5v-6h4v6h5V10" },
+  { to: "/website", label: "Edit website", icon: "M4 5h16v11H4zM8 20h8M12 16v4M8 9l2 2-2 2M13 13h3", permission: "website.edit" },
   { to: "/articles", label: "Articles", icon: "M7 4h10a2 2 0 012 2v14l-4-2-4 2-4-2-4 2V6a2 2 0 012-2zM9 8h6M9 12h6" },
   { to: "/categories", label: "Categories", icon: "M4 6h16M4 12h16M4 18h10" },
   { to: "/media", label: "Images & files", icon: "M4 5h16v14H4zM4 15l4-4 4 4 3-3 5 5M15 9h.01" },
@@ -56,8 +57,8 @@ export default function Layout({ children }) {
         </div>
         {nav}
         <div className="p-3 mt-2 border-t border-white/10">
-          <a href={`${SITE_URL}/blog/`} target="_blank" rel="noopener noreferrer" className="block rounded-lg px-3 py-2 text-sm font-semibold text-stone-300 hover:text-white hover:bg-white/10">
-            View live blog ↗
+          <a href={SITE_URL} target="_blank" rel="noopener noreferrer" className="block rounded-lg px-3 py-2 text-sm font-semibold text-stone-300 hover:text-white hover:bg-white/10">
+            View live website ↗
           </a>
         </div>
       </aside>

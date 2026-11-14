@@ -48,6 +48,7 @@ scripts/        One-time import of the starter articles (starter-content/)
 
 ## What the admin does
 
+- **Edit website:** text and photos of every main-site page (Home, Properties, Documents, NRI Property, About Us, Contact, footer). Forms are generated from `admin/src/lib/websiteSchema.js`; the current website text is in `admin/src/lib/website-defaults.json`, an exact copy of `src/content/defaults.json` in the main site repo (keep them identical). Each page is saved as one JSON row in `site_content`; "Reset to original" deletes the row. Phone numbers, email, address and social links come from Site settings.
 - **Articles:** rich-text editor, cover images, categories, tags, drafts → review → publish, unpublish, delete
 - **Media in articles:** images (auto-resized to WebP, max 1600 px), **YouTube videos** (paste a link; embedded with youtube-nocookie.com) and **PDF downloads** (max 1.9 MB)
 - **SEO per article:** SEO title, meta description, focus keyword, URL, social image, canonical, noindex, Google preview, SEO checklist
@@ -59,7 +60,7 @@ scripts/        One-time import of the starter articles (starter-content/)
 | Role | Can |
 |---|---|
 | Writer | Create and edit own drafts, upload files, submit for review |
-| Editor | Everything a writer can, plus edit/publish/unpublish any article, categories, page SEO, start a website update |
+| Editor | Everything a writer can, plus edit/publish/unpublish any article, Edit website, categories, page SEO, start a website update |
 | Admin | Everything, plus users, site settings, activity log |
 
 ## Accounts and who holds the logins
@@ -344,7 +345,8 @@ All routes are under `/api`. Everything except `/api/health`, `/api/public/*` an
 | Articles | `GET/POST /posts`, `GET/PUT/DELETE /posts/:id`, `POST /posts/:id/submit`, `/publish`, `/unpublish` |
 | Categories | `GET/POST /categories`, `PUT/DELETE /categories/:id` |
 | Media | `GET/POST /media` (multipart upload), `PUT/DELETE /media/:id` |
+| Website content | `GET /content`, `PUT /content/:page` (`{ value }`), `DELETE /content/:page` (reset). Pages: `home`, `properties`, `documents`, `nri`, `about`, `contact`, `footer` |
 | SEO & settings | `GET /seo/pages`, `PUT /seo/pages/:key`, `GET /seo/settings`, `PUT /seo/settings/:key` |
 | Users (admin) | `GET/POST /users`, `PUT/DELETE /users/:id` (`?transferTo=<id>`), `POST /users/:id/reset-password` |
 | Site | `GET /site/dashboard`, `GET /site/activity` (admin), `GET/POST /site/deploy` (status / start rebuild) |
-| Public (no login, CORS `*`) | `GET /public/content` (published articles, categories, page SEO, settings), `GET /public/media/:id` |
+| Public (no login, CORS `*`) | `GET /public/content` (published articles, categories, page SEO, settings, website content), `GET /public/media/:id` |

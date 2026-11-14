@@ -8,6 +8,7 @@ const PERMISSIONS = {
   "categories.manage": ["admin", "editor"],
   "media.manageAny": ["admin", "editor"],
   "seo.pages": ["admin", "editor"],
+  "website.edit": ["admin", "editor"],
   "settings.manage": ["admin"],
   "users.manage": ["admin"],
   "activity.view": ["admin"],
@@ -17,7 +18,7 @@ const PERMISSIONS = {
 export const ROLE_LABELS = { admin: "Admin", editor: "Editor", writer: "Writer" };
 export const ROLE_HELP = {
   admin: "Everything, including users and site settings",
-  editor: "Write, edit and publish all articles; manage categories, images and page SEO",
+  editor: "Write, edit and publish all articles; edit website pages; manage categories, images and page SEO",
   writer: "Write and edit their own drafts, then submit them for review",
 };
 

@@ -22,6 +22,8 @@ const ACTIONS = {
   "media.delete": "deleted image",
   "seo.page": "changed SEO for page",
   "settings.update": "changed site settings",
+  "website.update": "edited website page",
+  "website.reset": "reset website page to original",
   "user.create": "added user",
   "user.update": "updated user",
   "user.reset-password": "reset password for",

@@ -11,6 +11,7 @@ export const PERMISSIONS = {
   "categories.manage": ["admin", "editor"],
   "media.manageAny": ["admin", "editor"],
   "seo.pages": ["admin", "editor"],
+  "website.edit": ["admin", "editor"],
   "settings.manage": ["admin"],
   "users.manage": ["admin"],
   "activity.view": ["admin"],

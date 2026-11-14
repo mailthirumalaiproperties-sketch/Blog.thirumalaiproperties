@@ -1,4 +1,5 @@
 import { Hono } from "hono";
+import { contentImageIds, readSiteContent } from "./content.js";
 import { readSettings } from "./seo.js";
 
 // Read-only endpoints used by the main website's build. Only published content
@@ -9,7 +10,7 @@ const MEDIA_IN_HTML = /\/api\/public\/media\/([A-Za-z0-9_-]+)/g;
 
 pub.get("/content", async (c) => {
   const db = c.env.DB;
-  const [{ results: posts }, { results: categories }, { results: pages }, settings] = await Promise.all([
+  const [{ results: posts }, { results: categories }, { results: pages }, settings, siteContent] = await Promise.all([
     db
       .prepare(
         `SELECT p.*, c.slug AS category_slug FROM posts p LEFT JOIN categories c ON c.id = p.category_id
@@ -19,6 +20,7 @@ pub.get("/content", async (c) => {
     db.prepare("SELECT * FROM categories ORDER BY name").all(),
     db.prepare("SELECT * FROM page_seo").all(),
     readSettings(db),
+    readSiteContent(db),
   ]);
 
   const mediaIds = new Set();
@@ -30,6 +32,7 @@ pub.get("/content", async (c) => {
   }
   for (const p of pages) addMedia(p.og_media_id);
   addMedia(settings.seo_defaults?.defaultOgMediaId);
+  for (const id of contentImageIds(siteContent)) addMedia(id);
 
   let media = [];
   if (mediaIds.size) {
@@ -44,6 +47,7 @@ pub.get("/content", async (c) => {
   return c.json({
     generatedAt: new Date().toISOString(),
     settings,
+    siteContent,
     pages: Object.fromEntries(
       pages.map((p) => [p.page_key, { label: p.label, path: p.path, title: p.title, description: p.description, ogMediaId: p.og_media_id, noindex: Boolean(p.noindex) }])
     ),

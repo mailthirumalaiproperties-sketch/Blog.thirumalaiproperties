@@ -12,6 +12,7 @@ import MediaLibrary from "./pages/MediaLibrary.jsx";
 import Seo from "./pages/Seo.jsx";
 import Settings from "./pages/Settings.jsx";
 import Users from "./pages/Users.jsx";
+import Website from "./pages/Website.jsx";
 
 // The rich-text editor is large; load it only when an article is opened.
 const ArticleEditor = lazy(() => import("./pages/ArticleEditor.jsx"));
@@ -41,6 +42,7 @@ function NotFound() {
 
 const ROUTES = [
   { path: "/", render: () => <Dashboard /> },
+  { path: "/website", permission: "website.edit", render: () => <Website /> },
   { path: "/articles", render: () => <Articles /> },
   { path: "/articles/:id", render: ({ id }) => <ArticleEditor id={id} /> },
   { path: "/categories", render: () => <Categories /> },

@@ -1,0 +1,624 @@
+{
+  "home": {
+    "hero": {
+      "tag": "WELCOME TO",
+      "titleLine1": "YOUR TRUSTED",
+      "titleLine2": "REAL ESTATE PARTNER",
+      "titleLine3": "IN PONDICHERRY",
+      "highlights": [
+        "Buying",
+        "Selling",
+        "Document Registration"
+      ],
+      "subline": "NRI Property Management",
+      "primaryButton": "Explore Services",
+      "secondaryButton": "Contact Us",
+      "image": ""
+    },
+    "services": {
+      "tag": "OUR SERVICES",
+      "title": "Complete Property Solutions in Pondicherry & Puducherry",
+      "linkText": "Learn More",
+      "items": [
+        {
+          "title": "Buying & Selling of Properties",
+          "points": [
+            "Residential & Commercial",
+            "Property Consultation",
+            "Market Analysis",
+            "Hassle-free Transactions"
+          ],
+          "image": ""
+        },
+        {
+          "title": "Document Registration & Writing",
+          "points": [
+            "Sale Deed Registration",
+            "Agreement Drafting",
+            "Legal Verification",
+            "Document Writing Services"
+          ],
+          "image": ""
+        },
+        {
+          "title": "NRI Property Management",
+          "points": [
+            "Property Monitoring",
+            "Rental Management",
+            "Tax & Legal Assistance",
+            "Power of Attorney Support"
+          ],
+          "image": ""
+        }
+      ]
+    },
+    "whyChoose": {
+      "tag": "WHY CHOOSE US",
+      "items": [
+        {
+          "title": "Experienced Team",
+          "desc": "Skilled professionals with deep real estate expertise."
+        },
+        {
+          "title": "Transparent Process",
+          "desc": "Honest, transparent & client-first approach always."
+        },
+        {
+          "title": "Legally Secure",
+          "desc": "All documentation handled with complete legal compliance."
+        },
+        {
+          "title": "Dedicated Support",
+          "desc": "We are with you at every step before & after the service."
+        }
+      ]
+    },
+    "stats": {
+      "items": [
+        {
+          "value": "100+",
+          "label": "Happy Clients"
+        },
+        {
+          "value": "250+",
+          "label": "Properties Consulted"
+        },
+        {
+          "value": "500+",
+          "label": "Documents Processed"
+        },
+        {
+          "value": "10+",
+          "label": "Years Experience"
+        }
+      ]
+    },
+    "process": {
+      "tag": "OUR PROCESS",
+      "title": "Simple. Transparent. Effective.",
+      "steps": [
+        {
+          "title": "Consultation",
+          "desc": "We understand your requirements."
+        },
+        {
+          "title": "Property Verification",
+          "desc": "We verify all property details & documents."
+        },
+        {
+          "title": "Documentation",
+          "desc": "We prepare & verify all legal documents."
+        },
+        {
+          "title": "Registration",
+          "desc": "Smooth registration with legal compliance."
+        },
+        {
+          "title": "Successful Completion",
+          "desc": "Peace of mind & lifelong relationship."
+        }
+      ]
+    },
+    "testimonials": {
+      "items": [
+        {
+          "quote": "Excellent service and smooth process! The team at Thirumalai Properties guided us at every step. Highly recommended!",
+          "author": "Ramesh Kumar",
+          "stars": 5,
+          "image": ""
+        },
+        {
+          "quote": "Extremely professional and transparent documentation. They helped us buy our dream villa without any hassle. A++ service!",
+          "author": "Suresh Pillai",
+          "stars": 5,
+          "image": ""
+        },
+        {
+          "quote": "As an NRI, I was worried about property verification. Thirumalai Properties did a fantastic job verifying everything. Trustworthy team!",
+          "author": "Priya Ramakrishnan",
+          "stars": 5,
+          "image": ""
+        },
+        {
+          "quote": "Great support after registration too! They helped with tax transfers and utility connections. Excellent customer care.",
+          "author": "Rajesh Sekhar",
+          "stars": 5,
+          "image": ""
+        }
+      ]
+    }
+  },
+  "properties": {
+    "hero": {
+      "tag": "BUYING & SELLING",
+      "titleStart": "OF",
+      "titleHighlight": "PROPERTIES",
+      "text": "Helping you buy your dream property or sell with trust and ease.",
+      "buyButton": "I Want to Buy",
+      "sellButton": "I Want to Sell",
+      "image": ""
+    },
+    "whyChoose": {
+      "title": "WHY CHOOSE THIRUMALAI PROPERTIES?",
+      "items": [
+        {
+          "title": "Trusted & Transparent",
+          "desc": "We ensure complete transparency in every transaction."
+        },
+        {
+          "title": "Best Market Value",
+          "desc": "Get the best value whether you are buying or selling."
+        },
+        {
+          "title": "Expert Guidance",
+          "desc": "Our property experts guide you at every step."
+        },
+        {
+          "title": "Hassle Free Process",
+          "desc": "Smooth and hassle-free process from start to finish."
+        }
+      ]
+    },
+    "buySell": {
+      "title": "BUYING OR SELLING? WE MAKE IT SIMPLE",
+      "buyTitle": "Buying a Property?",
+      "buyText": "Find the perfect property that suits your needs and budget. We help you find the right one.",
+      "buyButton": "Explore Buying",
+      "sellTitle": "Selling a Property?",
+      "sellText": "List your property with us and reach genuine buyers. We get you the best deal.",
+      "sellButton": "Explore Selling"
+    },
+    "types": {
+      "title": "WE DEAL IN ALL TYPES OF PROPERTIES",
+      "items": [
+        {
+          "name": "Apartments",
+          "image": ""
+        },
+        {
+          "name": "Villas",
+          "image": ""
+        },
+        {
+          "name": "Plots",
+          "image": ""
+        },
+        {
+          "name": "Commercial",
+          "image": ""
+        },
+        {
+          "name": "Agricultural Land",
+          "image": ""
+        }
+      ]
+    },
+    "stats": {
+      "items": [
+        {
+          "value": "500+",
+          "label": "Happy Clients"
+        },
+        {
+          "value": "1000+",
+          "label": "Properties Sold"
+        },
+        {
+          "value": "15+",
+          "label": "Years of Experience"
+        },
+        {
+          "value": "10+",
+          "label": "Locations Covered"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to Buy or Sell\nYour Property?",
+      "text": "Connect with our property experts today and get the best guidance.",
+      "button": "Contact Us",
+      "image": ""
+    }
+  },
+  "documents": {
+    "hero": {
+      "tag": "THIRUMALAI PROPERTIES SERVICES",
+      "titleLine1": "DOCUMENT",
+      "titleLine2": "REGISTRATION",
+      "titleLine3": "& WRITING",
+      "text": "Secure, reliable and hassle-free document registration and writing services for all your property needs.",
+      "primaryButton": "Our Services",
+      "secondaryButton": "Contact Us",
+      "image": ""
+    },
+    "whyChoose": {
+      "title": "WHY CHOOSE THIRUMALAI PROPERTIES?",
+      "items": [
+        {
+          "title": "Legally Secure",
+          "desc": "All documents are handled as per legal norms and government regulations."
+        },
+        {
+          "title": "Expert Assistance",
+          "desc": "Our experts guide you through every step of the process."
+        },
+        {
+          "title": "Time Saving",
+          "desc": "Fast and efficient service with minimal paperwork from your side."
+        },
+        {
+          "title": "Confidential & Safe",
+          "desc": "Your information and documents are 100% safe with us."
+        }
+      ]
+    },
+    "services": {
+      "title": "OUR DOCUMENT SERVICES",
+      "items": [
+        {
+          "title": "Document Writing",
+          "desc": "We draft all types of property documents with accuracy and legal validity."
+        },
+        {
+          "title": "Document Registration",
+          "desc": "Hassle-free registration of sale deeds, title deeds and other documents."
+        },
+        {
+          "title": "Agreement Drafting",
+          "desc": "Sale Agreement, Lease Agreement, Rent Agreement and more."
+        },
+        {
+          "title": "EC & Patta Assistance",
+          "desc": "Assistance for Encumbrance Certificate, Patta transfer and related services."
+        },
+        {
+          "title": "Power of Attorney",
+          "desc": "Drafting and registration of Power of Attorney documents."
+        }
+      ]
+    },
+    "handled": {
+      "title": "DOCUMENTS WE HANDLE",
+      "items": [
+        "Sale Deed",
+        "Gift Deed",
+        "Partition Deed",
+        "Lease Deed",
+        "Will Deed",
+        "Relinquishment Deed"
+      ]
+    },
+    "process": {
+      "title": "OUR PROCESS",
+      "steps": [
+        {
+          "title": "Consultation",
+          "desc": "Share your requirements with our experts."
+        },
+        {
+          "title": "Document Preparation",
+          "desc": "We draft and verify the documents."
+        },
+        {
+          "title": "Review & Approval",
+          "desc": "You review and approve the documents."
+        },
+        {
+          "title": "Registration",
+          "desc": "We handle the registration process at the office."
+        },
+        {
+          "title": "Delivery",
+          "desc": "Registered documents delivered to you safely."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Need Help with Document Registration or Writing?",
+      "text": "Let our experts handle it for you. Contact us today!",
+      "button": "Contact Us"
+    }
+  },
+  "nri": {
+    "hero": {
+      "tag": "NRI PROPERTY MANAGEMENT",
+      "titleLine1": "Your Property.",
+      "titleLine2": "Our Responsibility.",
+      "text": "End-to-end property management services for NRIs.\nWe take care of your property as if it were our own.",
+      "highlights": [
+        "Trusted\nManagement",
+        "Regular\nUpdates",
+        "Maximum\nReturns",
+        "Complete\nPeace of Mind"
+      ],
+      "primaryButton": "Our Services",
+      "secondaryButton": "Contact Us",
+      "image": ""
+    },
+    "whyChoose": {
+      "title": "WHY CHOOSE THIRUMALAI PROPERTIES?",
+      "items": [
+        {
+          "title": "Trusted & Reliable",
+          "desc": "Your property is in safe hands with our experienced local team."
+        },
+        {
+          "title": "Local Presence",
+          "desc": "We have a strong local network to manage your property efficiently."
+        },
+        {
+          "title": "Timely Updates",
+          "desc": "Get regular updates and reports about your property."
+        },
+        {
+          "title": "Maximize Returns",
+          "desc": "We ensure the best rental income and value for your property."
+        },
+        {
+          "title": "Complete Peace of Mind",
+          "desc": "Relax while we handle every detail of your property."
+        }
+      ]
+    },
+    "services": {
+      "title": "OUR NRI PROPERTY MANAGEMENT SERVICES",
+      "items": [
+        {
+          "title": "Tenant Management",
+          "desc": "Finding reliable tenants, background verification and lease management."
+        },
+        {
+          "title": "Rent Collection",
+          "desc": "Timely rent collection and monthly rent statements."
+        },
+        {
+          "title": "Property Maintenance",
+          "desc": "Regular maintenance, repairs and renovation management."
+        },
+        {
+          "title": "Property Inspection",
+          "desc": "Routine inspections and detailed property reports."
+        },
+        {
+          "title": "Legal & Compliance",
+          "desc": "Ensuring legal compliance, documentation and tax assistance."
+        },
+        {
+          "title": "Utility Management",
+          "desc": "Management of utility bills, payments and service providers."
+        }
+      ]
+    },
+    "process": {
+      "title": "OUR MANAGEMENT PROCESS",
+      "steps": [
+        {
+          "title": "Understand Your Needs",
+          "desc": "We understand your property and management requirements."
+        },
+        {
+          "title": "Plan & Strategy",
+          "desc": "We create a customized management plan for your property."
+        },
+        {
+          "title": "Execute & Manage",
+          "desc": "Our team executes the plan and manages your property efficiently."
+        },
+        {
+          "title": "Regular Updates",
+          "desc": "You receive regular updates and reports about your property."
+        },
+        {
+          "title": "Peace of Mind",
+          "desc": "Sit back and relax while we take care of everything."
+        }
+      ]
+    },
+    "audience": {
+      "title": "WHO IS THIS FOR?",
+      "items": [
+        "NRIs living abroad",
+        "Frequent travelers",
+        "Busy professionals",
+        "Elderly property owners"
+      ]
+    },
+    "cta": {
+      "title": "Your Property Deserves the Best Care!",
+      "text": "Let us manage your property while you enjoy peace of mind.",
+      "button": "Contact Us Today"
+    }
+  },
+  "about": {
+    "hero": {
+      "tag": "ABOUT US",
+      "titleLine1": "Building Trust.",
+      "titleLine2": "Delivering Value.",
+      "paragraph1": "Thirumalai Properties is a trusted name in real estate, committed to helping clients buy, sell and manage properties in Pondicherry (Puducherry) with confidence.",
+      "paragraph2": "With years of experience, deep market knowledge and a client-first approach, we make every transaction smooth, transparent and successful.",
+      "button": "Get to Know Us",
+      "image": ""
+    },
+    "stats": {
+      "items": [
+        {
+          "value": "500+",
+          "label": "Happy Clients"
+        },
+        {
+          "value": "1000+",
+          "label": "Properties Sold"
+        },
+        {
+          "value": "15+",
+          "label": "Years of Experience"
+        },
+        {
+          "value": "10+",
+          "label": "Locations Covered"
+        }
+      ]
+    },
+    "story": {
+      "tag": "OUR STORY",
+      "title": "Your Dream, Our Mission",
+      "paragraph1": "Thirumalai Properties was founded with a simple goal – to provide honest, reliable and result-driven real estate services.",
+      "paragraph2": "We understand that every property decision is important. That's why we focus on building long-term relationships based on trust, integrity and transparency.",
+      "image": "",
+      "items": [
+        {
+          "title": "Client First",
+          "desc": "We listen, understand and deliver what's best for you."
+        },
+        {
+          "title": "Integrity",
+          "desc": "Honesty and transparency in every step."
+        },
+        {
+          "title": "Excellence",
+          "desc": "High standards and commitment in everything we do."
+        }
+      ]
+    },
+    "values": {
+      "title": "OUR VALUES",
+      "items": [
+        {
+          "title": "Trust",
+          "desc": "We believe in earning trust through our actions."
+        },
+        {
+          "title": "Commitment",
+          "desc": "We are committed to our clients and their goals."
+        },
+        {
+          "title": "Transparency",
+          "desc": "Clear communication and honest guidance."
+        },
+        {
+          "title": "Results",
+          "desc": "We focus on delivering the best possible outcomes."
+        }
+      ]
+    },
+    "team": {
+      "tag": "MEET OUR TEAM",
+      "title": "Experts Who Care",
+      "intro": "Our experienced professionals are dedicated to providing the best real estate solutions with personalized service and expert advice.",
+      "members": [
+        {
+          "name": "A. Vishnu Varadhan BA, DDW",
+          "role": "Document Writer & Real Estate Expert",
+          "bio": "With a strong educational background in Arts (BA) and specialized training in Document Writing (DDW), Mr. Vishnu Varadhan offers unparalleled expertise in legal drafting, property registrations, and real estate guidance. He is dedicated to delivering transparent, legally secure, and stress-free transactions for clients in Pondicherry.",
+          "badges": [
+            "Legal Drafting",
+            "Real Estate Consulting"
+          ],
+          "image": ""
+        }
+      ]
+    },
+    "whyUs": {
+      "tag": "WHY CHOOSE US?",
+      "title": "We Make Real Estate Simple & Stress-Free",
+      "text": "From finding the perfect property to handling all the paperwork, we're here to make the entire process easy and hassle-free.",
+      "bullets": [
+        "Wide range of verified properties",
+        "End-to-end support",
+        "Expert guidance at every step",
+        "Hassle-free documentation",
+        "After-sales support"
+      ],
+      "image": ""
+    }
+  },
+  "contact": {
+    "hero": {
+      "tag": "GET IN TOUCH",
+      "titleLine1": "We're Here to Help",
+      "titleLine2": "You Find the",
+      "titleHighlight": "Right Property",
+      "paragraph1": "Have questions about buying, selling or managing properties? Our team is ready to assist you.",
+      "paragraph2": "Reach out to us today!",
+      "items": [
+        {
+          "title": "Expert Support",
+          "desc": "Talk to our property experts."
+        },
+        {
+          "title": "Quick Response",
+          "desc": "We value your time and respond fast."
+        },
+        {
+          "title": "Trusted Service",
+          "desc": "Your satisfaction is our priority."
+        }
+      ],
+      "image": ""
+    },
+    "details": {
+      "title": "Get In Touch",
+      "line1": "Have a question or need assistance?",
+      "line2": "Reach out to us using the details below.",
+      "hours": "Mon - Sat: 9:00 AM - 7:00 PM",
+      "hoursNote": "Sunday: By Appointment"
+    },
+    "form": {
+      "title": "Send Us a Message",
+      "text": "Fill out the form below and our team will get back to you soon.",
+      "button": "Send Message",
+      "privacyNote": "Your information is safe with us.",
+      "successTitle": "Message Sent Successfully!",
+      "successText": "Thank you for reaching out. We will contact you soon.",
+      "errorText": "Failed to send your message. Please check your connection or contact us directly."
+    },
+    "connect": {
+      "title": "Other Ways to Connect",
+      "whatsappTitle": "WhatsApp",
+      "whatsappText": "Chat with us for quick assistance",
+      "callTitle": "Call Us",
+      "callText": "Speak directly with our experts",
+      "emailTitle": "Email Us",
+      "emailText": "Drop us an email anytime",
+      "visitTitle": "Visit Office",
+      "visitText": "Come and meet our team",
+      "visitLink": "Get Directions"
+    }
+  },
+  "footer": {
+    "cta": {
+      "title": "We're Here to Help You!",
+      "callButton": "Call Now",
+      "whatsappButton": "WhatsApp Us"
+    },
+    "about": {
+      "text": "Your Trusted Partner in Real Estate & Documentation Services & NRI Properties Management in Pondicherry."
+    },
+    "columns": {
+      "quickLinksTitle": "Quick Links",
+      "servicesTitle": "Our Services",
+      "contactTitle": "Contact Us"
+    },
+    "copyright": "© 2026 THIRUMALAI PROPERTIES."
+  }
+}

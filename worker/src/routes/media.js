@@ -1,6 +1,7 @@
 import { Hono } from "hono";
 import { can, requireAuth } from "../lib/auth.js";
 import { newId } from "../lib/crypto.js";
+import { CONTENT_SECTIONS } from "./content.js";
 import { fail, logActivity, nowIso, text } from "../lib/util.js";
 
 // D1 rows max out at ~2 MB; the admin compresses images to WebP before upload.
@@ -98,6 +99,8 @@ media.delete("/:id", async (c) => {
 
   const usedInContent = await c.env.DB.prepare("SELECT title FROM posts WHERE content_html LIKE ? LIMIT 1").bind(`%/api/public/media/${id}%`).first();
   if (usedInContent) fail(409, `This file is used inside the post "${usedInContent.title}". Remove it from the post first.`);
+  const usedOnWebsite = await c.env.DB.prepare("SELECT section FROM site_content WHERE value LIKE ? LIMIT 1").bind(`%"image":"${id}"%`).first();
+  if (usedOnWebsite) fail(409, `This photo is used on the website (Edit website → ${CONTENT_SECTIONS[usedOnWebsite.section] ?? usedOnWebsite.section}). Choose a different photo there first.`);
 
   await c.env.DB.prepare("DELETE FROM media WHERE id = ?").bind(id).run();
   await logActivity(c, "media.delete", "media", id, row.filename);
