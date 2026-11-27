@@ -118,6 +118,9 @@ export default function Settings() {
               <Field label="Google Search Console verification code" hint="Only the content value of the google-site-verification meta tag. Optional: the site is already verified by file.">
                 {(id) => <Input id={id} maxLength={120} {...bind("googleVerification")} />}
               </Field>
+              <Field label="Google Analytics Measurement ID" hint="GA4 ID like G-XXXXXXXXXX (Google Analytics → Admin → Data streams). Leave blank to turn analytics off.">
+                {(id) => <Input id={id} placeholder="G-XXXXXXXXXX" maxLength={40} {...bind("googleAnalyticsId")} />}
+              </Field>
             </>
           )}
         </SettingsCard>

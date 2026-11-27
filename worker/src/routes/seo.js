@@ -60,7 +60,7 @@ const SETTING_FIELDS = {
     name: 80, phone: 30, phone2: 30, whatsapp: 20, email: 254, streetAddress: 200, locality: 80, postalCode: 12,
     region: 80, country: 2, instagram: 300, youtube: 300, facebook: 300,
   },
-  seo_defaults: { titleSuffix: 60, defaultDescription: 320, defaultOgMediaId: 40, googleVerification: 120 },
+  seo_defaults: { titleSuffix: 60, defaultDescription: 320, defaultOgMediaId: 40, googleVerification: 120, googleAnalyticsId: 40 },
 };
 
 export async function readSettings(db) {
